@@ -1,0 +1,52 @@
+﻿@model User
+
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+
+
+
+<h3> New customer ? Please Register Here </h3>
+
+
+<form asp-action="Register" method="post">
+
+    <div>
+        <label asp-for="Fullname"></label>
+        <input asp-for="Fullname" />
+        <span asp-validation-for="Fullname"></span>
+    </div>
+
+    <br />
+
+    <div>
+        <label asp-for="Username"></label>
+        <input asp-for="Username" />
+        <span asp-validation-for="Username"></span>
+    </div>
+
+    <br />
+
+    <div>
+        <label asp-for="Password"></label>
+        <input asp-for="Password" />
+        <span asp-validation-for="Password"></span>
+    </div>
+
+    <br />
+
+    <div>
+        <label asp-for="ConfirmPassword" ></label>
+        <input asp-for="ConfirmPassword" />
+        <span asp-validation-for="ConfirmPassword"></span>
+    </div>
+
+    <br />
+
+    <button type="submit">Register</button>
+
+</form>

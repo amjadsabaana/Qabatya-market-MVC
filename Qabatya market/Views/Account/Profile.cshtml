@@ -1,0 +1,33 @@
+﻿@model User
+
+<h2>User Details</h2>
+
+<p>
+    <strong>Full Name:</strong>
+    @Model.Fullname
+</p>
+
+<p>
+    <strong>Username:</strong>
+    @Model.Username
+</p>
+
+<p>
+    <strong>Role:</strong>
+    @Model.Role
+</p>
+
+<br />
+
+<a asp-controller="Account"
+   asp-action="ChangePassword">
+    Change Password
+</a>
+
+<br />
+<br />
+
+<a asp-controller="Market"
+   asp-action="Index">
+    Back to Market
+</a>

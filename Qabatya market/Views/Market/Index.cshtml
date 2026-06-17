@@ -1,0 +1,83 @@
+﻿
+<h1 style="text-align:center">
+    Qabatiya Market
+</h1>
+
+
+<div style="text-align:center; margin-bottom:20px;">
+
+    <a asp-controller="Account"
+       asp-action="Profile">
+        My Profile
+    </a>
+
+    &nbsp;&nbsp; | &nbsp;&nbsp;
+
+    <a asp-controller="Account"
+       asp-action="Logout">
+        Logout
+    </a>
+
+</div>
+
+
+
+
+<p style="text-align:center">
+    Choose a category
+</p>
+
+<br />
+
+<div style="display:flex;
+            justify-content:center;
+            gap:50px;">
+
+    <div style="
+        border:1px solid black;
+        padding:20px;
+        text-align:center;
+        width:300px;">
+
+        <img src="~/images/fruits.jpg"
+             width="250"
+             height="180" />
+
+        <h2>Fruits</h2>
+
+        <a asp-controller="Product"
+           asp-action="Fruits">
+            View Fruits
+        </a>
+
+    </div>
+
+    <div style="
+        border:1px solid black;
+        padding:20px;
+        text-align:center;
+        width:300px;">
+
+        <img src="~/images/vegetables.jpg"
+             width="250"
+             height="180" />
+
+        <h2>Vegetables</h2>
+
+        <a asp-controller="Product"
+           asp-action="Vegetables">
+            View Vegetables
+        </a>
+
+    </div>
+
+</div>
+
+<br />
+
+<div style="text-align:center">
+    <a asp-controller="Account"
+       asp-action="Logout">
+        Logout
+    </a>
+</div>

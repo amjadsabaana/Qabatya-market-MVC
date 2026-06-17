@@ -1,0 +1,86 @@
+﻿@model List<Product>
+
+<h1>Admin Dashboard</h1>
+
+
+<a asp-controller="Account"
+   asp-action="Profile">
+    My Profile
+</a>
+
+&nbsp;&nbsp; | &nbsp;&nbsp;
+
+<a asp-controller="Account"
+   asp-action="Logout">
+    Logout
+</a>
+
+<br />
+<br />
+
+
+
+
+<p>Manage market products</p>
+
+<a asp-controller="Product" asp-action="Create">
+    Add New Product
+</a>
+
+<br />
+<br />
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Image</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>CategoryId</th>
+        <th>Actions</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+                <img src="~/images/@item.ImageName" width="80" />
+            </td>
+
+            <td>@item.ProductName</td>
+            <td>@item.Price</td>
+            <td>@item.Quantity</td>
+            <td>@item.CategoryId</td>
+
+            <td>
+                <a asp-controller="Product"
+                   asp-action="Edit"
+                   asp-route-id="@item.ProductId">
+                    Edit
+                </a>
+
+                |
+
+                <a asp-controller="Product"
+                   asp-action="Delete"
+                   asp-route-id="@item.ProductId">
+                    Delete
+                </a>
+
+                |
+
+                <a asp-controller="Product"
+                   asp-action="Details"
+                   asp-route-id="@item.ProductId">
+                    Details
+                </a>
+            </td>
+        </tr>
+    }
+</table>
+
+<br />
+
+<a asp-controller="Account" asp-action="Logout">
+    Logout
+</a>

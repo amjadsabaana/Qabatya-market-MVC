@@ -1,0 +1,25 @@
+﻿@model Product
+
+<h2>Product Details</h2>
+
+<div>
+    <img src="~/images/@Model.ImageName" width="300" />
+</div>
+
+<br />
+
+<p><strong>Name:</strong> @Model.ProductName</p>
+
+<p><strong>Description:</strong> @Model.Description</p>
+
+<p><strong>Price:</strong> @Model.Price</p>
+
+<p><strong>Quantity:</strong> @Model.Quantity</p>
+
+<p><strong>Category Id:</strong> @Model.CategoryId</p>
+
+<br />
+
+<a asp-action="Fruits">Back to Fruits</a>
+<br />
+<a asp-action="Vegetables">Back to Vegetables</a>
